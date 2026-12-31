@@ -3,3 +3,7 @@ packages: []
 allowBuilds:
   esbuild: true
   msw: false
+
+minimumReleaseAgeExclude:
+  - '@fontsource-variable/inter@6.0.2'
+  - lucide-react@1.97.0
