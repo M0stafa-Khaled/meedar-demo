@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://meedar-dev-demo.vercel.app/sitemap.xml
