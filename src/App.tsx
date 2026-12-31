@@ -12,7 +12,7 @@ import { WhyMeedar } from "./components/why-meedar"
 
 const App = () => {
   return (
-    <>
+    <main>
       <AnnouncementBar />
       <Header />
 
@@ -26,7 +26,7 @@ const App = () => {
       <FreeMeasurement />
 
       <Footer />
-    </>
+    </main>
   )
 }
 

@@ -20,7 +20,7 @@ export const Footer = () => {
                   ميدار للأثاث
                 </h2>
                 <p className="mt-1 text-sm text-[#8A9AB2]">
-                  أثاث منزل بتصميم سعودي
+                  أثاث منزلي بتصميم سعودي
                 </p>
               </div>
             </a>
